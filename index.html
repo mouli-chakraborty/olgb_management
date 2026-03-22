@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--fontawsome link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--css link-->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!--navbar starts-->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="./index.html" class="logo">
+                    <img src="./image/logo-image.png" alt="logo-image">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="./index.html">home</a></li>
+                    <li><a href="#">about</a></li>
+                    <li><a href="#">projects</a></li>
+                    <li><a href="#">blog</a></li>
+                </ul>
+                <a href="#" class="cmn-btn">contact us<i class="fa-solid fa-arrow-right-long"></i></a>
+                <i class="fa-solid fa-bars hamburger"></i>
+            </nav>
+        </div>
+    </header>
+    <!--navbar ends-->
+    <!--hamburger-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".hamburger").click(function () {
+                $(".nav-links").toggle();
+                $(selector).show("slide", { direction: "left" }, 1000);
+
+
+            });
+        });
+    </script>
+    <!--hamburger-->
+    <main>
+        <!--banner starts-->
+        <section class="banner">
+            <div class="container">
+                <div class="banner-child">
+                    <span class="banner-text">
+                        we are fillo
+                    </span>
+                    <h1>
+                        real estate agency
+                    </h1>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur. Diam vivamus pellentesque feugiat luctus adipiscing
+                        massa urna. Leo egestas pretium mattis tincidunt hac et cum habitant semper.
+                    </p>
+                    <a href="#" class="cmn-btn">get in touch<i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+            </div>
+        </section>
+        <!--banner ends-->
+        <!--about starts-->
+        <section class="about com-gap">
+            <div class="container">
+                <div class="about-child">
+                    <div class="left">
+                        <div class="inner-about abt-left">
+                            <h2>about</h2>
+                            <figure>
+                                <img src="./image/about-image.png" alt="about-image" class="abt-image">
+                            </figure>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur. Vel fermentum eget augue dolor eu non.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="right">
+                        <div class="inner-about">
+                            <h2>we use real estate to show our appreciation of the world.</h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur. Porttitor adipiscing sed viverra vitae enim
+                                aliquet elit ut. Nulla fermentum mi pellentesque pharetra faucibus eget purus. Vivamus
+                                lectus sed lacus imperdiet.
+                            </p>
+                            <a href="#" class="cmn-btn abt-btn">learn more<i
+                                    class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--about ends-->
+        <!--between section starts-->
+        <section class="between com-gap">
+            <div class="container">
+                <div class="between-child">
+                    <div class="left-between">
+                        <div class="inner-between">
+                            <h2>
+                                capabilities & services
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="right-between">
+                        <div class="inner-between">
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur. Ut blandit semper eget imperdiet nibh mpor.
+                                Netus
+                                morbi
+                                nibh neque blandit mattis eu donec placerat.
+                            </p>
+                            <a href="#" class="cmn-btn abt-btn"> <i class="fa-solid fa-arrow-left-long"></i></a>
+                            <a href="#" class="cmn-btn abt-btn"> <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--between section ends-->
+        <!--about2 starts-->
+        <section class="about com-gap">
+            <div class="container">
+                <div class="about-child">
+                    <div class="left2">
+                        <figure>
+                            <img src="./image/about2-image.png" alt="about2-image" class="abt2-image">
+                        </figure>
+                    </div>
+                    <div class="right2 about2">
+                        <div class="about-card">
+                            <div class="card-header">
+                                <h3 class="heading-5">buy properties</h3>
+                                <span class="arrow"><i class="fa-solid fa-arrow-right-long"></i></span>
+                            </div>
+                            <div class="card-content">
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur. Egestas velit ipsum vel orci
+                                    scelerisque dui nulla. Condimentum nascetur nam penatibus et justo magna
+                                    luctus urna elit.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="about-card">
+                            <div class="card-header">
+                                <h3 class="heading-5">sell properties</h3>
+                                <span class="arrow"><i class="fa-solid fa-arrow-right-long"></i></span>
+                            </div>
+                        </div>
+                        <div class="about-card">
+                            <div class="card-header">
+                                <h3 class="heading-5">rent properties</h3>
+                                <span class="arrow"><i class="fa-solid fa-arrow-right-long"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--about2 ends-->
+        <!--between section starts-->
+        <section class="between com-gap">
+            <div class="container">
+                <div class="between-child">
+                    <div class="left-between">
+                        <div class="inner-between">
+                            <h2>
+                                our latest projects
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="right-between">
+                        <div class="inner-between">
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur. Ut blandit semper eget imperdiet nibh tempor.
+                                Netus morbi nibh neque blandit mattis eu donec placerat.
+                            </p>
+                            <a href="#" class="cmn-btn abt-btn"> <i class="fa-solid fa-arrow-left-long"></i></a>
+                            <a href="#" class="cmn-btn abt-btn"> <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--between section ends-->
+        <!--card starts-->
+        <section class="card com-gap">
+            <div class="container">
+                <div class="card-child">
+                    <div class="cmn-card">
+                        <div class="text">
+                            <h3 class="heading-5">aliva priva jardin</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur. At mauris urna viverra sed morbi adipiscing
+                                auctor.
+                            </p>
+                        </div>
+                        <div class="image">
+                            <figure>
+                                <img src="./image/card-1-image.png" alt="card-1-image">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="cmn-card">
+                        <div class="text">
+                            <h3 class="heading-5">aliva priva jardin</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur. At mauris urna viverra sed morbi adipiscing
+                                auctor.
+                            </p>
+                        </div>
+                        <div class="image">
+                            <figure>
+                                <img src="./image/card-2-image.png" alt="card-2-image">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="cmn-card">
+                        <div class="text">
+                            <h3 class="heading-5">aliva priva jardin</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur. At mauris urna viverra sed morbi adipiscing
+                                auctor.
+                            </p>
+                        </div>
+                        <div class="image">
+                            <figure>
+                                <img src="./image/card-3-image.png" alt="card-3-image">
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--card ends-->
+        <!--betweet section 2 starts-->
+        <section class="between2 com-gap">
+            <div class="container">
+                <div class="between2-child">
+                    <div class="bt-head">
+                        <div class="bt-head2">
+                            <h2 class="bt-right">Every space has a soul — discover yours with us.</h2>
+                        </div>
+                    </div>
+                    <div class="bt-btn">
+                        <div class="bt-btn-right">
+                            <a href="#" class="cmn-btn bt-btn1">get in touch<i
+                                    class="fa-solid fa-arrow-right-long"></i></a>
+                            <a href="#" class="cmn-btn bt-btn2">browse services<i
+                                    class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--betweet section 2 ends-->
+        <!--about3 starts-->
+        <section class="about3 com-gap">
+            <div class="container">
+                <div class="about3-child">
+                    <div class="left3">
+                        <div class="inner1-about3">
+                            <h2>what our client says</h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur. Ut blandit semper eget imperdiet nibh tempor.
+                                Netus morbi nibh neque blandit mattis eu donec placerat.
+                            </p>
+                            <a href="#" class="cmn-btn abt-btn"> <i class="fa-solid fa-arrow-left-long"></i></a>
+                            <a href="#" class="cmn-btn abt-btn"> <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    <div class="right3">
+                        <div class="right-about1">
+                            <div class="inner2-about3">
+                                <figure>
+                                    <img src="./image/about3-image.png" alt="about3-image" class="abt3-img">
+                                </figure>
+                                <h5>june cooper</h5>
+                                <p>designer</p>
+                                <p>
+                                    “Lorem ipsum dolor sit amet consectetur. Vel fermentum eget augue dolor eu non.”
+                                </p>
+                            </div>
+                        </div>
+                        <div class="right-about2">
+                            <div class="inner2-about3">
+                                <figure>
+                                    <img src="./image/about4-image.png" alt="about4-image" class="abt3-img">
+                                </figure>
+                                <h5>june cooper</h5>
+                                <p>designer</p>
+                                <p>
+                                    “Lorem ipsum dolor sit amet consectetur. Vel fermentum eget augue dolor eu non.”
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--about3 ends-->
+        <!--between section starts-->
+        <section class="between com-gap">
+            <div class="container">
+                <div class="between-child">
+                    <div class="left-between">
+                        <div class="inner-between">
+                            <h2>
+                                news & articles
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="right-between">
+                        <div class="inner-between2">
+                            <a href="#" class="cmn-btn abt-btn"> <i class="fa-solid fa-arrow-left-long"></i></a>
+                            <a href="#" class="cmn-btn abt-btn"> <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--between section ends-->
+        <!--card2 starts-->
+        <section class="card2 com-gap">
+            <div class="container">
+                <div class="card2-child">
+                    <div class="cmn-card2">
+                        <div class="card2-image">
+                            <figure>
+                                <img src="./image/card2-1-image.png" alt="card2-1-image" class="card-two">
+                            </figure>
+                        </div>
+                        <div class="card2-text">
+                            <div class="card2-inner">
+                                <h3 class="heading-5">great guide</h3>
+                                <div class="card2-span">
+                                    <span class="card2-intext">8feb, 2003</span>
+                                </div>
+                                <div class="card2-button">
+                                    <a href="#" class="cmn-btn abt2-btn">read more<i
+                                            class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur. Egestas semper cursus mattis turpis et....
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cmn-card2">
+
+                        <div class="card2-image">
+                            <figure>
+                                <img src="./image/card2-2-image.png" alt="card2-2-image" class="card-two">
+                            </figure>
+                        </div>
+                        <div class="card2-text">
+                            <div class="card2-inner">
+                                <h3 class="heading-5">great guide</h3>
+                                <div class="card2-span">
+                                    <span class="card2-intext">8feb, 2003</span>
+                                </div>
+                                <div class="card2-button">
+                                    <a href="#" class="cmn-btn abt2-btn">read more<i
+                                            class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur. Egestas semper cursus mattis turpis et....
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--card2 ends-->
+    </main>
+    <!--footer starts-->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-child">
+                <div class="footer-upper">
+                    <div class="footer-head">
+                        want to keep up with the latest
+                    </div>
+                    <div class="form">
+                        <div class="footer-head2">
+                            sign up for our newsletter
+                        </div>
+                        <form action="#">
+                            <input type="email" id="email" placeholder="enter your email">
+                        </form>
+                        
+                    </div>
+                </div>
+                <div class="footer-lower">
+                    <div class="cmn-footer">
+                        <a href="./index.html" class="logo">
+                            <img src="./image/logo-image.png" alt="logo-image">
+                        </a>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur. Gravida auctor dolor malesuada.
+                        </p>
+                    </div>
+                    <div class="cmn-footer">
+                        <ul class="footer-links">
+                            <li><a href="./index.html">home</a></li>
+                            <li><a href="#">about</a></li>
+                            <li><a href="#">projects</a></li>
+                            <li><a href="#">blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="cmn-footer">
+                        <div class="ft-head">
+                            <a href="mailto:fillo@gmail.com">fillo@gmail.com</a>
+                        </div>
+                        <ul class="footer-links2">
+                            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--footer ends-->
+</body>
+
+</html>
